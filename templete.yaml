@@ -1,0 +1,10 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: This is a practice of creating S3 Bucket using AWS CFT
+
+Resources:
+    S3Bucket:
+        Type: 'AWS::S3::Bucket'
+        Properties:
+            BucketName: "aws-demo-buckets-karan"
+    
+    
