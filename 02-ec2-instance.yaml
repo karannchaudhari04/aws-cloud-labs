@@ -1,8 +1,14 @@
 AWSTemplateFormatVersion: "2010-09-09"
-Description: This is a practice of launching an EC2 Instance using AWS CFT
+Description: Creating an EC2 Instance using CloudForamtion
 
 Resources:
-  Practice-CFT:
+  CFTInstance:
     Type: AWS::EC2::Instance
     Properties:
-      ImageId: 
+      ImageId: ami-0e3c0368ae603fc18
+      InstanceType: t3.micro
+      KeyName: aws_login
+    
+      Tags:
+        - Key: Name
+          Value: My-First-EC2-Using-CFT
