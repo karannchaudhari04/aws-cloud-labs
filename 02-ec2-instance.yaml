@@ -1,0 +1,8 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: This is a practice of launching an EC2 Instance using AWS CFT
+
+Resources:
+  Practice-CFT:
+    Type: AWS::EC2::Instance
+    Properties:
+      ImageId: 
